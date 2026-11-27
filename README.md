@@ -1,66 +1,65 @@
-# LedgerLink 💰
+# LedgerLink
 
-A full-stack financial account management system that helps users and advisors manage users, accounts, transactions, and notifications. Built with ASP.NET Core and React, LedgerLink provides a secure and efficient way to handle financial data.
+A full-stack financial account management system that helps users and advisors manage users, accounts, transactions, and notifications. Built with ASP.NET Core and React.
 
-## ✨ Features
+The backend API implements the features below. The React frontend is so far one dashboard page with sample data; it doesn't call the API yet.
 
-### 👥 User Management
-- 🔐 Secure user authentication with JWT
-- 📝 User registration and profile management
-- 👮 Role-based access control (User/Admin)
-- 🔒 Password hashing with BCrypt
-- ✅ Account activation/deactivation
+## Features
 
-### 💳 Account Management
-- 🏦 Multiple account types support
-- 📊 Real-time balance tracking
-- 📈 Account status monitoring
-- 💱 Currency support
-- 📜 Transaction history
+### User Management
+- Secure user authentication with JWT
+- User registration and profile management
+- Role-based access control (User/Admin)
+- Password hashing with BCrypt
+- Account activation/deactivation
 
-### 💸 Transaction Management
-- 🔄 Secure transaction processing
-- 🔔 Transaction notifications
-- 💰 Balance updates
-- 📋 Transaction history tracking
-- 📊 Transaction status monitoring
+### Account Management
+- Multiple account types support
+- Balance tracking
+- Account status monitoring
+- Currency support
+- Transaction history
 
-### 🔔 Notification System
-- ⚡ Real-time transaction notifications
-- 🚨 System alerts
-- 📧 Email notifications (coming soon)
-- ⚙️ Notification preferences
-- 📌 Read/unread status tracking
+### Transaction Management
+- Transaction processing
+- Transaction notifications
+- Balance updates
+- Transaction history tracking
+- Transaction status monitoring
 
-## 🛠️ Tech Stack
+### Notification System
+- Transaction notifications
+- System alerts
+- Email notifications (coming soon)
+- Read/unread status tracking
 
-### 🔙 Backend
-- ⚡ ASP.NET Core 7.0 Web API
-- 🗄️ Entity Framework Core with SQL Server
-- 🔑 JWT Authentication
-- 🧪 xUnit for testing
-- 📚 Swagger/OpenAPI for API documentation
-- 🔒 BCrypt for password hashing
-- 🔄 AutoMapper for object mapping
+## Tech Stack
 
-### 🔜 Frontend
-- ⚛️ React 18.x
-- 🎨 Material-UI for components
-- 🌐 Axios for HTTP requests
-- 🛣️ React Router DOM for navigation
-- 📦 Redux Toolkit for state management
-- 🧪 Jest and React Testing Library for testing
+### Backend
+- ASP.NET Core 7.0 Web API
+- Entity Framework Core with SQL Server
+- JWT Authentication
+- xUnit for testing
+- Swagger/OpenAPI for API documentation
+- BCrypt for password hashing
+- AutoMapper for object mapping
 
-## 📋 Prerequisites
+### Frontend
+- React 19
+- Material-UI for components
+- React Router DOM for navigation
+- Jest and React Testing Library for testing
 
-- ⚡ .NET 7.0 SDK or later
-- 🟢 Node.js 16.x or later
-- 🗄️ SQL Server (LocalDB or remote instance)
-- 📦 Git
+## Prerequisites
 
-## 🔧 Environment Setup
+- .NET 7.0 SDK or later
+- Node.js 16.x or later
+- SQL Server (LocalDB or remote instance)
+- Git
 
-### 🔙 Backend Configuration
+## Environment Setup
+
+### Backend Configuration
 1. Create a `appsettings.Development.json` file in `backend/LedgerLink.API`:
 ```json
 {
@@ -76,15 +75,15 @@ A full-stack financial account management system that helps users and advisors m
 }
 ```
 
-### 🔜 Frontend Configuration
+### Frontend Configuration
 1. Create a `.env` file in the `frontend` directory:
 ```
 REACT_APP_API_URL=http://localhost:5000
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
-### 🔙 Backend Setup
+### Backend Setup
 1. Navigate to the backend directory:
    ```bash
    cd backend
@@ -104,7 +103,7 @@ REACT_APP_API_URL=http://localhost:5000
    ```
 5. Access Swagger UI at: http://localhost:5000/swagger
 
-### 🔜 Frontend Setup
+### Frontend Setup
 1. Navigate to the frontend directory:
    ```bash
    cd frontend
@@ -119,49 +118,48 @@ REACT_APP_API_URL=http://localhost:5000
    ```
 4. Access the application at: http://localhost:3000
 
-## 📚 API Documentation
+## API Documentation
 
-### 🔐 Authentication
-- 🔑 POST /api/auth/login - User login
-- ✍️ POST /api/auth/register - User registration
+### Authentication
+- POST /api/auth/login - User login
+- POST /api/auth/register - User registration
 
-### 👥 Users
-- 📋 GET /api/users - List all users (Admin only)
-- 👤 GET /api/users/{id} - Get user by ID
-- ➕ POST /api/users - Create new user
-- ✏️ PUT /api/users/{id} - Update user
-- 🗑️ DELETE /api/users/{id} - Delete user
-- 🔑 PUT /api/users/change-password - Change password
+### Users
+- GET /api/users - List all users (Admin only)
+- GET /api/users/{id} - Get user by ID
+- POST /api/users - Create new user
+- PUT /api/users/{id} - Update user
+- DELETE /api/users/{id} - Delete user
+- PUT /api/users/change-password - Change password
 
-### 💳 Accounts
-- 📋 GET /api/accounts/{userId} - Get user accounts
-- 👤 GET /api/accounts/{id} - Get account details
-- ➕ POST /api/accounts - Create account
-- ✏️ PUT /api/accounts/{id} - Update account
-- 🗑️ DELETE /api/accounts/{id} - Delete account
+### Accounts
+- GET /api/accounts/{userId} - Get user accounts
+- GET /api/accounts/{id} - Get account details
+- POST /api/accounts - Create account
+- PUT /api/accounts/{id} - Update account
+- DELETE /api/accounts/{id} - Delete account
 
-### 💸 Transactions
-- 📋 GET /api/transactions?accountId={id} - List transactions
-- 👤 GET /api/transactions/{id} - Get transaction details
-- ➕ POST /api/transactions - Create transaction
-- ✏️ PUT /api/transactions/{id} - Update transaction
-- 🗑️ DELETE /api/transactions/{id} - Delete transaction
+### Transactions
+- GET /api/transactions?accountId={id} - List transactions
+- GET /api/transactions/{id} - Get transaction details
+- POST /api/transactions - Create transaction
+- PUT /api/transactions/{id} - Update transaction
+- DELETE /api/transactions/{id} - Delete transaction
 
-### 🔔 Notifications
-- 📋 GET /api/notifications?userId={id} - Get user notifications
-- ✅ PUT /api/notifications/{id}/read - Mark notification as read
-- 🗑️ DELETE /api/notifications/{id} - Delete notification
+### Notifications
+- GET /api/notifications?userId={id} - Get user notifications
+- PUT /api/notifications/{id}/read - Mark notification as read
+- DELETE /api/notifications/{id} - Delete notification
 
-## 👨‍💻 Development
+## Development
 
-### 📝 Code Style
-- 🔙 Backend follows C# coding conventions
-- 🔜 Frontend uses ESLint and Prettier
-- 📋 EditorConfig for consistent formatting
+### Code Style
+- Backend follows C# coding conventions
+- Frontend uses ESLint (the Create React App config)
 
-### 🧪 Testing
-- 🔙 Backend: xUnit tests
-- 🔜 Frontend: Jest and React Testing Library
+### Testing
+- Backend: xUnit tests
+- Frontend: Jest and React Testing Library
 - Run backend tests:
   ```bash
   cd backend
@@ -173,18 +171,17 @@ REACT_APP_API_URL=http://localhost:5000
   npm test
   ```
 
-### 🔒 Security Features
-- 🔑 JWT-based authentication
-- 🔒 Password hashing with BCrypt
-- 👮 Role-based authorization
-- 🔒 HTTPS enforcement
-- 🛡️ SQL injection prevention
-- 🛡️ XSS protection
-- 🌐 CORS configuration
+### Security Features
+- JWT-based authentication
+- Password hashing with BCrypt
+- Role-based authorization
+- HTTPS redirection
+- Parameterized queries through Entity Framework Core
+- CORS configuration
 
-## 🚀 Deployment
+## Deployment
 
-### 🔙 Backend Deployment
+### Backend Deployment
 1. Build the application:
    ```bash
    cd backend/LedgerLink.API
@@ -194,7 +191,7 @@ REACT_APP_API_URL=http://localhost:5000
 3. Configure environment variables and connection strings
 4. Run database migrations
 
-### 🔜 Frontend Deployment
+### Frontend Deployment
 1. Build the application:
    ```bash
    cd frontend
@@ -203,17 +200,17 @@ REACT_APP_API_URL=http://localhost:5000
 2. Deploy the contents of the `build` folder to your hosting environment
 3. Configure environment variables
 
-## 🤝 Contributing
+## Contributing
 
-1. 🍴 Fork the repository
-2. 🌿 Create a feature branch
-3. 💾 Commit your changes
-4. 📤 Push to the branch
-5. 📬 Create a Pull Request
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to the branch
+5. Create a Pull Request
 
-## 📄 License
+## License
 
-MIT License - see the [LICENSE](LICENSE) file for details
+All rights reserved. This repository has no open-source license.
 
 ## Dashboard Preview
 

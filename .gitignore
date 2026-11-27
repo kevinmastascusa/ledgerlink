@@ -1,0 +1,5 @@
+# Installed packages, build output and macOS files stay out of git
+node_modules/
+bin/
+obj/
+.DS_Store
